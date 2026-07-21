@@ -1,7 +1,8 @@
 # E-Portfolio 1 – Artificial Intelligence
 
 ## Artefact 1 – What is Artificial Intelligence?
-
+![Artefact 1]
+(photo_2026-07-21_20-25-47.jpg)
 ### Link
 (Paste the YouTube link)
 
