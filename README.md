@@ -13,12 +13,12 @@ This video was an excellent choice for explaining Artificial Intelligence in a s
 ---
 
 ## Artefact 2 – News Article
-
+!1[Artefact 2](photo_2026-07-21_20-25-47.jpg)
 ### Link
-(Paste the news article link)
+(https://share.google/riSpYZhS1a8QxDq6o)
 
 ### Summary
-Write your summary here.
+Write your summary here.r
 
 ### Justification
 Explain why you chose this artefact.
