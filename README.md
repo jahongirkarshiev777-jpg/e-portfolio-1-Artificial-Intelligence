@@ -13,7 +13,7 @@ This video was an excellent choice for explaining Artificial Intelligence in a s
 ---
 
 ## Artefact 2 – News Article
-!1[Artefact 2](photo_2026-07-21_20-25-47.jpg)
+[Artefact 2](photo_2026-07-28_10-56-59.jpg)
 ### Link
 (https://share.google/riSpYZhS1a8QxDq6o)
 
