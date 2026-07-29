@@ -30,7 +30,7 @@ In conclusion after having read the article i now possess a thorough comprehensi
 ---
 
 ## Artefact 3 – Scholarly Article
-![Artefact 3](Image_111.jpg)
+![Artefact 3](image_111.jpg)
 
 ### Link
 (https://news.stanford.edu/stories/2026/07/how-ai-is-helping-states-cut-through-decades-of-red-tape)
