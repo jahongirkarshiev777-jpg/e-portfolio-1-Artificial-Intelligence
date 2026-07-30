@@ -63,7 +63,7 @@ The overall outcome from participating in this workshop was an increase in knowl
 As an Information Technology Student, I feel inspired by this workshop to continue my education on ai and how we can ethically utilise the technology responsibly in our future.
 
 ### Workshop Photo
-(Add your workshop photo here.)
+![Workshop Photo](photo_1.jpg)
 
 ---
 
