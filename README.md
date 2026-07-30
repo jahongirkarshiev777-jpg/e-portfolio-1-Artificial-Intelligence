@@ -68,5 +68,9 @@ As an Information Technology Student, I feel inspired by this workshop to contin
 ---
 
 ## References
-
-List your references in CQU Harvard style.76
+> BBC News article
+BBC News 2026, AI: [Title of the article], BBC News, viewed [date you accessed it], https://www.bbc.com/news/articles/c2l799gxjjpo.
+> Stanford News article
+Stanford News 2026, How AI is helping states cut through decades of red tape, Stanford News, viewed [date you accessed it], https://news.stanford.edu/stories/2026/07/how-ai-is-helping-states-cut-through-decades-of-red-tape.
+> YouTube video (if you used Learn Bright)
+Learn Bright 2023, Artificial Intelligence (AI) for Kids, YouTube video, viewed [date you accessed it], https://www.youtube.com/.
