@@ -50,13 +50,17 @@ Within the fields of Cybersecurity and Technology Management, being aware of how
 ## Artefact 4 – Workshop Reflection
 
 ### Workshop Details
-- Week:
-- Date:
-- Tutor:
-- Campus:
+- Week: 2
+- Date: 30/07/2026
+- Tutor: Khalel Petrus
+- Campus: Brisbane 
 
 ### Reflection
-Write what you learned during the workshop.
+I first learned during our workshop that artificial intelligence (AI) will play an increasingly important role in daily life across various sectors. We touched upon its applications in areas like healthcare, education, businesses, and governments. The experience shed light on how AI goes beyond inventing new technologies, involving considerations about their responsible usage within ethical boundaries.
+One key insight gained from participating was understanding AI's potential for boosting productivity through handling repetitive tasks efficiently while analysing massive quantities of data effectively enough to empower us towards making superior choices. But there are pitfalls too with AI implementation – threats encompassing invasion into private domains along with prejudice imbedded algorithms capable propagating false narratives coupled with fears regarding substitution impacting employment opportunities thus reinforcing critical necessity maintaining human supervision mechanisms alongside drawing up comprehensive principles embodying moral imperatives regarding application scenarios concerning this emergent tech.
+In addition to deepening comprehension regarding intricacies surrounding deployment prospects vis-à-vis limitations thereof, developing proficiency at navigating digital repositories enabled acquisition enhanced competencies pertaining locating credible materials whilst distinguishing nuances between diverse kinds thereof followed subsequently condensing content gleaned via reading comprehensions all penned individually without relying directly copying verbatim passages culled straight from textual contents thereby facilitating improved grasp onto subject matter under contemplation.
+The overall outcome from participating in this workshop was an increase in knowledge around artificial intelligence as well as an understanding that ai should be used to support humans not replace us.
+As an Information Technology Student, I feel inspired by this workshop to continue my education on ai and how we can ethically utilise the technology responsibly in our future.
 
 ### Workshop Photo
 (Add your workshop photo here.)
