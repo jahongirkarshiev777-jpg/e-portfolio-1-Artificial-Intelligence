@@ -62,9 +62,6 @@ In addition to deepening comprehension regarding intricacies surrounding deploym
 The overall outcome from participating in this workshop was an increase in knowledge around artificial intelligence as well as an understanding that ai should be used to support humans not replace us.
 As an Information Technology Student, I feel inspired by this workshop to continue my education on ai and how we can ethically utilise the technology responsibly in our future.
 
-### Workshop Photo
-![Workshop Photo](photo_1.jpg)
-
 ---
 
 ## References
