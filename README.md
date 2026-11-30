@@ -51,8 +51,8 @@ Within the fields of Cybersecurity and Technology Management, being aware of how
 
 ### Workshop Details
 - Week: 2
-- Date: 30/07/2026
-- Tutor: Khalel Petrus
+- Date: 30/11/2026
+- Tutor: Guido Governatori
 - Campus: Brisbane 
 
 ### Reflection
